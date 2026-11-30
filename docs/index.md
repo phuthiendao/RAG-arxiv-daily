@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.11.28
+## Updated on 2026.11.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -342,8 +342,8 @@ layout: default
 |**2026-09-15**|**Query-Aware Source-Risk Triage for Retrieval-Augmented Generation**|Kainan Zhou et.al.|[2609.16564](http://arxiv.org/abs/2609.16564)|null|-|
 |**2026-09-15**|**AquiLLM: Evaluating Faithfulness in Open-Weight RAG-LLM Systems for Scientific Research**|Bernie Boscoe et.al.|[2609.16519](http://arxiv.org/abs/2609.16519)|null|-|
 |**2026-09-15**|**Predicting Partial Answer Quality and Utility in Agentic Retrieval-Augmented Generation**|Fangzheng Tian et.al.|[2609.16453](http://arxiv.org/abs/2609.16453)|null|CIKM 2026|
-|**2026-09-14**|**CLEAR: Cross-Source Evidence Adjudication for Large Language Models in Medicine**|Shuai Wang et.al.|[2609.16301](http://arxiv.org/abs/2609.16301)|null|-|
-|**2026-09-14**|**LLM Inference in a Flash!**|Sebastian Zhao et.al.|[2609.16161](http://arxiv.org/abs/2609.16161)|null|-|
+|**2026-09-14**|**CLEAR: Cross-Source Evidence Adjudication for Large Language Models in Medicine**|Shuai Wang et.al.|[2609.16301](http://arxiv.org/abs/2609.16301)|**[link](https://github.com/Yale-BIDS-Chen-Lab/Cross-source_LLM_Evidence_Adjudication_and_Resolution)**|-|
+|**2026-09-14**|**LLM Inference in a Flash!**|Sebastian Zhao et.al.|[2609.16161](http://arxiv.org/abs/2609.16161)|**[link](https://github.com/xlite-dev/Awesome-LLM-Inference)**|-|
 |**2026-09-14**|**LLMs as Master Forgers: Generating Synthetic Time Series Data for Manufacturing**|Mantek Singh et.al.|[2609.16155](http://arxiv.org/abs/2609.16155)|null|-|
 |**2026-09-14**|**RAG-CT: Mitigating Privacy Risks on Retrieval-Augmented Generation Systems via Scanning Prompt Distribution**|Xingyu Lyu et.al.|[2609.16095](http://arxiv.org/abs/2609.16095)|null|-|
 |**2026-09-14**|**The Router Within: Eliciting Native Skill Routing from a Frozen LLM**|Ruishuo Chen et.al.|[2609.15982](http://arxiv.org/abs/2609.15982)|null|-|
