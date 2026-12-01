@@ -1,4 +1,4 @@
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,6 +15,36 @@
 
 |Publish Date|Title|Authors|PDF|Code|Note|
 |---|---|---|---|---|---|
+|**2026-11-30**|**HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question**|Qingsen Ma et.al.|[2611.41395](http://arxiv.org/abs/2611.41395)|null|-|
+|**2026-11-30**|**Conflict-Aware Retrieval-Augmented Generation: Knowledge Conflict Detection, Reranking, and Adaptive Context Selection**|Alaa Zahweh et.al.|[2611.41367](http://arxiv.org/abs/2611.41367)|null|-|
+|**2026-11-30**|**Conversation-as-Data RAG: Comparing Graph-Based Retrieval Architectures for Cross-Meeting Question Answering**|Fernando Perez Tapia et.al.|[2611.41208](http://arxiv.org/abs/2611.41208)|null|-|
+|**2026-11-30**|**Ledger: Learned Budget Allocation For Approximate Nearest Neighbor Search**|Raghav Mittal et.al.|[2611.41192](http://arxiv.org/abs/2611.41192)|null|-|
+|**2026-11-30**|**Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation**|Xiaokun Yang et.al.|[2611.41116](http://arxiv.org/abs/2611.41116)|**[link](https://github.com/YyyxKun/P3A)**|ICML 2026|
+|**2026-11-30**|**A Multi-Layer Reference-Free Completeness Framework for Retrieval Tuning in ESG KPI Extraction**|Kianna Kazemi et.al.|[2611.41053](http://arxiv.org/abs/2611.41053)|null|-|
+|**2026-11-30**|**Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory**|Beichen Huang et.al.|[2611.40954](http://arxiv.org/abs/2611.40954)|**[link](https://github.com/Beichen-Hg/Vernier)**|-|
+|**2026-11-30**|**Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search**|Zekai Wu et.al.|[2611.40712](http://arxiv.org/abs/2611.40712)|null|-|
+|**2026-11-30**|**Synchronous Verified Semantic Caching: An Empirical Study**|Chengyou Xin et.al.|[2611.40702](http://arxiv.org/abs/2611.40702)|null|-|
+|**2026-11-30**|**Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation**|Min-Young Yu et.al.|[2611.40458](http://arxiv.org/abs/2611.40458)|null|-|
+|**2026-11-30**|**SieveVL: A Sub-Billion Dual-Granularity Evidence Reranker and Localizer for Multimodal Retrieval-Augmented Generation**|Haoyue Peng et.al.|[2611.40413](http://arxiv.org/abs/2611.40413)|null|-|
+|**2026-11-30**|**When Does Query Expansion Help Agent Memory? A Multi-Seed Study of Selective Expansion and Gate Reliability**|Salomon Diei et.al.|[2611.40323](http://arxiv.org/abs/2611.40323)|null|-|
+|**2026-11-30**|**H-Mem+: Source-Augmented Hierarchical Memory for Budgeted Evidence Matching**|Shaoning Zeng et.al.|[2611.40299](http://arxiv.org/abs/2611.40299)|null|-|
+|**2026-11-30**|**ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems**|Hongru Hou et.al.|[2611.40294](http://arxiv.org/abs/2611.40294)|null|-|
+|**2026-11-29**|**Adaptive Temporal Retrieval for Time-Sensitive Question Answering**|Daksh Agarwal et.al.|[2611.39979](http://arxiv.org/abs/2611.39979)|null|-|
+|**2026-11-29**|**ViBES: Learning Budgeted Multimodal Evidence Selection for Agentic Reasoning**|Shreyan Ganguly et.al.|[2611.39967](http://arxiv.org/abs/2611.39967)|null|-|
+|**2026-11-28**|**What File-Level Hits Hide in Bug Localization: Paths, Functions, and Repair**|Libin Chen et.al.|[2611.38872](http://arxiv.org/abs/2611.38872)|null|-|
+|**2026-11-28**|**Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources**|Eason Lai et.al.|[2611.38590](http://arxiv.org/abs/2611.38590)|null|EACL 2027|
+|**2026-11-28**|**Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance**|Felix Woolford et.al.|[2611.38421](http://arxiv.org/abs/2611.38421)|null|-|
+|**2026-11-27**|**Margin-Gated Cascade Reranking: Does Per-Query Depth Selection Beat a Fixed Top-k?**|Phuong Huu Vu Tran et.al.|[2611.38368](http://arxiv.org/abs/2611.38368)|null|-|
+|**2026-11-27**|**Data-derived extrapolation priors for post-hoc Pareto reranking in symbolic regression**|Thiémokho Fall et.al.|[2611.38355](http://arxiv.org/abs/2611.38355)|null|-|
+|**2026-11-27**|**Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL**|Sharath Chandra Kampili et.al.|[2611.38297](http://arxiv.org/abs/2611.38297)|null|-|
+|**2026-11-27**|**Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models**|Sidra Nasir et.al.|[2611.38190](http://arxiv.org/abs/2611.38190)|null|-|
+|**2026-11-27**|**A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation**|Jungseob Lee et.al.|[2611.37839](http://arxiv.org/abs/2611.37839)|null|-|
+|**2026-11-27**|**REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank**|Tianyi Li et.al.|[2611.37705](http://arxiv.org/abs/2611.37705)|null|EACL 2027|
+|**2026-11-27**|**A Comparative Reproducibility Study of Jev and Leading Reranking Models**|Sajad Ebrahimi et.al.|[2611.37664](http://arxiv.org/abs/2611.37664)|null|-|
+|**2026-11-27**|**Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications**|Selene Báez Santamaría et.al.|[2611.37484](http://arxiv.org/abs/2611.37484)|null|-|
+|**2026-11-27**|**Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints**|Georgios Feretzakis et.al.|[2611.37400](http://arxiv.org/abs/2611.37400)|null|-|
+|**2026-11-27**|**TabDivER: A Diversity-Enhanced Retrieval Framework for Tabular Foundation Models**|Haotian Gu et.al.|[2611.37302](http://arxiv.org/abs/2611.37302)|null|KDD 2027|
+|**2026-11-27**|**SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling**|Yu Bao et.al.|[2611.37191](http://arxiv.org/abs/2611.37191)|null|NeurIPS 2026|
 |**2026-11-25**|**ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation**|Jiajun Hou et.al.|[2611.34366](http://arxiv.org/abs/2611.34366)|null|-|
 |**2026-11-25**|**MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance**|Truong Phan et.al.|[2611.34188](http://arxiv.org/abs/2611.34188)|null|EACL 2027|
 |**2026-11-25**|**Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability**|Xichong Zhang et.al.|[2611.34051](http://arxiv.org/abs/2611.34051)|null|-|
@@ -609,7 +639,7 @@
 |**2026-07-22**|**Overview of FinMMEval 2026 Task 2: Multilingual Financial Short-Answer Question Answering**|Zhuohan Xie et.al.|[2607.19867](http://arxiv.org/abs/2607.19867)|null|-|
 |**2026-07-22**|**VizRAG: Enhancing Retrieval-Augmented Generation with Hypergraph Visualization**|Yanbin Wei et.al.|[2607.19830](http://arxiv.org/abs/2607.19830)|null|-|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## Agentic AI
 
@@ -646,5 +676,5 @@
 |**2026-11-25**|**PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence**|Haochen Luo et.al.|[2611.34215](http://arxiv.org/abs/2611.34215)|null|-|
 |**2026-11-25**|**Compute-Aware Submodular Online Learning in Open Multi-Agent Systems**|Jing Liu et.al.|[2611.34211](http://arxiv.org/abs/2611.34211)|null|-|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
