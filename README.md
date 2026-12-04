@@ -1,4 +1,4 @@
-## Updated on 2026.12.01
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,6 +15,36 @@
 
 |Publish Date|Title|Authors|PDF|Code|Note|
 |---|---|---|---|---|---|
+|**2026-12-03**|**USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education**|Nathan Elger et.al.|[2612.06141](http://arxiv.org/abs/2612.06141)|null|-|
+|**2026-12-03**|**E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries**|Haoyue Zhang et.al.|[2612.05645](http://arxiv.org/abs/2612.05645)|null|-|
+|**2026-12-03**|**Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval**|Shu Zhou et.al.|[2612.05551](http://arxiv.org/abs/2612.05551)|null|AAAI 2027|
+|**2026-12-03**|**PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium**|Zhangming Niu et.al.|[2612.05509](http://arxiv.org/abs/2612.05509)|null|-|
+|**2026-12-03**|**Generation of Cryptography Algorithms Using AI Agents**|Ashish Kundu et.al.|[2612.05468](http://arxiv.org/abs/2612.05468)|null|-|
+|**2026-12-03**|**Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning**|Qunhui Zhang et.al.|[2612.05414](http://arxiv.org/abs/2612.05414)|null|TKDE|
+|**2026-12-03**|**Training-Free Improvement with Translation-Instruction Soft-Token Injection for Indonesian Retrieval Augmented Generation**|Tjeng Wawan Cenggoro et.al.|[2612.05132](http://arxiv.org/abs/2612.05132)|null|-|
+|**2026-12-03**|**Mem- $\infty$ : Test-time Evolving Memory Embedding Models**|Guibin Zhang et.al.|[2612.05129](http://arxiv.org/abs/2612.05129)|null|-|
+|**2026-12-03**|**Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation**|Ji Dai et.al.|[2612.04884](http://arxiv.org/abs/2612.04884)|null|WSDM 2027|
+|**2026-12-03**|**QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval**|Zhoucai Tang et.al.|[2612.04768](http://arxiv.org/abs/2612.04768)|null|AAAI 2027|
+|**2026-12-02**|**STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory**|Han Wu et.al.|[2612.03803](http://arxiv.org/abs/2612.03803)|null|-|
+|**2026-12-02**|**LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training**|Seungyoon Lee et.al.|[2612.03679](http://arxiv.org/abs/2612.03679)|null|AAAI 2027|
+|**2026-12-02**|**Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion**|Thu-Huong Vu et.al.|[2612.03623](http://arxiv.org/abs/2612.03623)|null|-|
+|**2026-12-02**|**ENCORE: Private Retrieval Beyond Vector Similarity**|Yunki Kim et.al.|[2612.03596](http://arxiv.org/abs/2612.03596)|null|-|
+|**2026-12-02**|**Cross-modal Image Recommendation for News Articles by Multimodal Foundation Models-based Retrieval-Reranking**|Damianos Galanopoulos et.al.|[2612.03476](http://arxiv.org/abs/2612.03476)|null|-|
+|**2026-12-01**|**Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation**|Yuan Gao et.al.|[2612.02878](http://arxiv.org/abs/2612.02878)|null|-|
+|**2026-12-01**|**LLM-Compiled Wiki versus RAG for Classroom Question Answering**|Brian Wright et.al.|[2612.02851](http://arxiv.org/abs/2612.02851)|null|-|
+|**2026-12-01**|**Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval**|Yauhen Babakhin et.al.|[2612.02850](http://arxiv.org/abs/2612.02850)|null|-|
+|**2026-12-01**|**Order-Marginalized Scoring for Any-Order Autoregressive Models**|Arthur Deng et.al.|[2612.02848](http://arxiv.org/abs/2612.02848)|null|NeurIPS 2026|
+|**2026-12-01**|**Generating Assignments for Domain-Specific Programming Languages with Retrieval-Augmented Generation**|Rahad Arman Nabid et.al.|[2612.02668](http://arxiv.org/abs/2612.02668)|null|-|
+|**2026-12-01**|**ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval**|Kishen N Gowda et.al.|[2612.02602](http://arxiv.org/abs/2612.02602)|null|-|
+|**2026-12-01**|**GovernRAG: Governance of Retrieval and Response Generation**|Madhav Sunil et.al.|[2612.02208](http://arxiv.org/abs/2612.02208)|null|-|
+|**2026-12-03**|**Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking**|Lei Huang et.al.|[2612.02056](http://arxiv.org/abs/2612.02056)|null|AAAI 2027|
+|**2026-12-01**|**Evaluating Sparse, Dense, and Hybrid Retrieval-Augmented Generation for Sinhala Question Answering**|Aneegha Thithiesha Mahabaduge et.al.|[2612.01982](http://arxiv.org/abs/2612.01982)|null|-|
+|**2026-12-01**|**How to Guide Relation-Free Graphs? Coverage-Aware Graph Retrieval-Augmented Generation via Syntax-Constrained Propagation**|Jiyu Tian et.al.|[2612.01979](http://arxiv.org/abs/2612.01979)|null|-|
+|**2026-12-01**|**Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models**|Haowen Wan et.al.|[2612.01614](http://arxiv.org/abs/2612.01614)|null|-|
+|**2026-12-01**|**Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer**|Jiahao Cao et.al.|[2612.01429](http://arxiv.org/abs/2612.01429)|null|-|
+|**2026-12-01**|**Retrieval Fairness vs. Generation Fairness: An Analysis with Fair Ranking Data from NTCIR and TREC**|Hanpei Fang et.al.|[2612.01339](http://arxiv.org/abs/2612.01339)|null|-|
+|**2026-12-01**|**Hybridizing Large Language Models and Ontologies for the Automated Generation of XR Learning Scenarios**|Gabrielle Caneval et.al.|[2612.01304](http://arxiv.org/abs/2612.01304)|null|-|
+|**2026-12-01**|**CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling**|Yanting Chen et.al.|[2612.01288](http://arxiv.org/abs/2612.01288)|null|-|
 |**2026-11-30**|**HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question**|Qingsen Ma et.al.|[2611.41395](http://arxiv.org/abs/2611.41395)|null|-|
 |**2026-11-30**|**Conflict-Aware Retrieval-Augmented Generation: Knowledge Conflict Detection, Reranking, and Adaptive Context Selection**|Alaa Zahweh et.al.|[2611.41367](http://arxiv.org/abs/2611.41367)|null|-|
 |**2026-11-30**|**Conversation-as-Data RAG: Comparing Graph-Based Retrieval Architectures for Cross-Meeting Question Answering**|Fernando Perez Tapia et.al.|[2611.41208](http://arxiv.org/abs/2611.41208)|null|-|
@@ -639,7 +669,7 @@
 |**2026-07-22**|**Overview of FinMMEval 2026 Task 2: Multilingual Financial Short-Answer Question Answering**|Zhuohan Xie et.al.|[2607.19867](http://arxiv.org/abs/2607.19867)|null|-|
 |**2026-07-22**|**VizRAG: Enhancing Retrieval-Augmented Generation with Hypergraph Visualization**|Yanbin Wei et.al.|[2607.19830](http://arxiv.org/abs/2607.19830)|null|-|
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## Agentic AI
 
@@ -676,5 +706,5 @@
 |**2026-11-25**|**PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence**|Haochen Luo et.al.|[2611.34215](http://arxiv.org/abs/2611.34215)|null|-|
 |**2026-11-25**|**Compute-Aware Submodular Online Learning in Open Multi-Agent Systems**|Jing Liu et.al.|[2611.34211](http://arxiv.org/abs/2611.34211)|null|-|
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
