@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.04
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,6 +11,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code | Note |
 |:---------|:-----------------------|:---------|:------|:------|:------|
+|**2026-12-04**|**Vision-Language Identity Reranking for Text-to-Image Person Retrieval**|Jiayi Ni et.al.|[2612.07762](http://arxiv.org/abs/2612.07762)|null|-|
+|**2026-12-04**|**EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG**|Jigyansha Jeevan Rout et.al.|[2612.07423](http://arxiv.org/abs/2612.07423)|null|-|
+|**2026-12-04**|**From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation**|Holle Meding et.al.|[2612.07324](http://arxiv.org/abs/2612.07324)|null|-|
+|**2026-12-04**|**Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments**|Motaz Saad et.al.|[2612.07299](http://arxiv.org/abs/2612.07299)|null|-|
+|**2026-12-04**|**Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking**|Jeewoo Yoon et.al.|[2612.06892](http://arxiv.org/abs/2612.06892)|null|AAAI 2027|
+|**2026-12-03**|**Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery**|Olympia Saha et.al.|[2612.06553](http://arxiv.org/abs/2612.06553)|null|-|
+|**2026-12-03**|**Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples**|Afshin Sadeghi et.al.|[2612.06456](http://arxiv.org/abs/2612.06456)|null|EACL 2027, WWW|
 |**2026-12-03**|**USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education**|Nathan Elger et.al.|[2612.06141](http://arxiv.org/abs/2612.06141)|null|-|
 |**2026-12-03**|**E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries**|Haoyue Zhang et.al.|[2612.05645](http://arxiv.org/abs/2612.05645)|null|-|
 |**2026-12-03**|**Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval**|Shu Zhou et.al.|[2612.05551](http://arxiv.org/abs/2612.05551)|null|AAAI 2027|
