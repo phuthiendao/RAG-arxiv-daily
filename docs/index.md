@@ -250,7 +250,7 @@ layout: default
 |**2026-10-21**|**Protection Is Not One Event: A Survey of RAG Protection Research by Measured Endpoint**|Peiyang Liu et.al.|[2610.30193](http://arxiv.org/abs/2610.30193)|null|-|
 |**2026-10-21**|**Graph Topology Meets Energy-Driven Pathfinding: Preserving Contextual Consistency in Retrieval-Augmented Generation**|Yufeng Li et.al.|[2610.29933](http://arxiv.org/abs/2610.29933)|null|EMNLP 2026|
 |**2026-10-21**|**MAPS: Macro-Adaptive Parallel Reasoning for Regulating Search Momentum in Retrieval-Augmented Generation**|Xinze Li et.al.|[2610.29792](http://arxiv.org/abs/2610.29792)|null|-|
-|**2026-10-21**|**Retrieval Augmented Generation Compositionality**|Ido Levy et.al.|[2610.29722](http://arxiv.org/abs/2610.29722)|null|-|
+|**2026-10-21**|**Retrieval Augmented Generation Compositionality**|Ido Levy et.al.|[2610.29722](http://arxiv.org/abs/2610.29722)|**[link](https://github.com/dolev31/lasagna)**|-|
 |**2026-10-21**|**Directional Posterior Feedback Fusion for Query Reformulation in Dense Retrieval**|Yiteng Tu et.al.|[2610.29464](http://arxiv.org/abs/2610.29464)|null|-|
 |**2026-10-21**|**Learning Marginal Viewpoint Utility for Budgeted Evidence Selection in RAG**|Yiyang Duan et.al.|[2610.29234](http://arxiv.org/abs/2610.29234)|null|-|
 |**2026-10-21**|**C $^2$ U in RAG: Compositional Concept Unlearning in Retrieval-Augmented Generation**|Yiyang Duan et.al.|[2610.29223](http://arxiv.org/abs/2610.29223)|null|-|
@@ -699,8 +699,8 @@ layout: default
 |**2026-11-25**|**LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions**|Chaewon Kim et.al.|[2611.34328](http://arxiv.org/abs/2611.34328)|null|-|
 |**2026-11-25**|**MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems**|Yue Xu et.al.|[2611.34327](http://arxiv.org/abs/2611.34327)|null|-|
 |**2026-11-25**|**IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?**|Abdullah Hashmat et.al.|[2611.34303](http://arxiv.org/abs/2611.34303)|null|EACL 2027|
-|**2026-11-25**|**WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation**|Tianxiang Jiang et.al.|[2611.34292](http://arxiv.org/abs/2611.34292)|null|-|
-|**2026-11-25**|**StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation**|Modi Jin et.al.|[2611.34290](http://arxiv.org/abs/2611.34290)|null|-|
+|**2026-11-25**|**WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation**|Tianxiang Jiang et.al.|[2611.34292](http://arxiv.org/abs/2611.34292)|**[link](https://github.com/Tencent/WebVibe)**|-|
+|**2026-11-25**|**StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation**|Modi Jin et.al.|[2611.34290](http://arxiv.org/abs/2611.34290)|**[link](https://github.com/ghost233lism/StateWeaver)**|-|
 |**2026-11-25**|**Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems**|Manit Baser et.al.|[2611.34278](http://arxiv.org/abs/2611.34278)|null|-|
 |**2026-11-25**|**Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments**|Yinjun Liu et.al.|[2611.34254](http://arxiv.org/abs/2611.34254)|null|-|
 |**2026-11-25**|**MedSkill-E $^{2}$ : Evaluating and Evolving Skills for Medical Agents**|Jingjing Hua et.al.|[2611.34250](http://arxiv.org/abs/2611.34250)|null|-|

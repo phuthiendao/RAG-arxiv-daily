@@ -235,7 +235,7 @@
 |**2026-10-27**|**TaskBridge: Technical Report for SIGIR 2026 eCommerce Challenge**|Zhiheng Fu et.al.|[2610.37231](http://arxiv.org/abs/2610.37231)|null|SIGIR 2026|
 |**2026-10-27**|**Lossless Compression of Proximity Graph Indexes for Efficient Approximate Nearest Neighbors Search**|Francesco Benocci et.al.|[2610.37176](http://arxiv.org/abs/2610.37176)|null|CIKM 2026|
 |**2026-10-27**|**Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval**|Pasha Abrishamchian et.al.|[2610.37162](http://arxiv.org/abs/2610.37162)|null|CIKM 2026|
-|**2026-10-27**|**Tessera: Structure-Completed Evidence Units for Web Retrieval-Augmented Generation**|Peichun Hua et.al.|[2610.37080](http://arxiv.org/abs/2610.37080)|null|-|
+|**2026-10-27**|**Tessera: Structure-Completed Evidence Units for Web Retrieval-Augmented Generation**|Peichun Hua et.al.|[2610.37080](http://arxiv.org/abs/2610.37080)|**[link](https://github.com/sarendis56/Tessera)**|-|
 |**2026-10-28**|**SpectRAG: Weighted Chunk Graphs for Token-Budgeted Context Selection in Multi-Hop Retrieval-Augmented Generation**|Zafer Sahinoglu et.al.|[2610.36991](http://arxiv.org/abs/2610.36991)|null|-|
 |**2026-10-27**|**Beyond the Evidence Coherence Trap: Agent-Driven Evidence Selection for Temporally Disordered Fake News Detection**|Chi Wang et.al.|[2610.36764](http://arxiv.org/abs/2610.36764)|null|-|
 |**2026-10-27**|**TACO-Graph: Automated Construction of Text-Atributed Graphs**|Amiri Hayes et.al.|[2610.36650](http://arxiv.org/abs/2610.36650)|null|-|
@@ -267,7 +267,7 @@
 |**2026-10-20**|**GARRET: Generative Feedback for Region Retrieval in Visual Documents**|Weijian Jian et.al.|[2610.27829](http://arxiv.org/abs/2610.27829)|null|-|
 |**2026-10-20**|**RAG-NIMBF: A Non-Invasive, Modular Benchmarking Framework for Automated RAG Configuration Analysis**|Niclas Hart et.al.|[2610.27816](http://arxiv.org/abs/2610.27816)|null|-|
 |**2026-10-19**|**SweepANN: A GPU-Accelerated Large-K Approximate Vector Search for Drug Discovery**|Zhenyu Zhang et.al.|[2610.27306](http://arxiv.org/abs/2610.27306)|null|-|
-|**2026-10-19**|**FLINT: Fixed-budget Late Interaction**|Himank Handa et.al.|[2610.27273](http://arxiv.org/abs/2610.27273)|null|-|
+|**2026-10-19**|**FLINT: Fixed-budget Late Interaction**|Himank Handa et.al.|[2610.27273](http://arxiv.org/abs/2610.27273)|**[link](https://github.com/hmk55555/FLINT)**|-|
 |**2026-10-19**|**LatComm: Reusable Context Compression for Latent Communication between Large Language Models**|Huawei Lin et.al.|[2610.26840](http://arxiv.org/abs/2610.26840)|null|-|
 |**2026-10-19**|**KEEP-Bench: Evaluating Evidence Preservation in Context Compression**|Ziqing Man et.al.|[2610.26827](http://arxiv.org/abs/2610.26827)|null|-|
 |**2026-10-19**|**EpiLens: Lightweight RAG for Epidemiological Knowledge Acquisition**|Vincenzo Perri et.al.|[2610.26730](http://arxiv.org/abs/2610.26730)|null|-|
