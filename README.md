@@ -1,4 +1,4 @@
-## Updated on 2026.12.10
+## Updated on 2026.12.13
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,6 +15,36 @@
 
 |Publish Date|Title|Authors|PDF|Code|Note|
 |---|---|---|---|---|---|
+|**2026-12-10**|**Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments**|Georg Hofmann et.al.|[2612.17109](http://arxiv.org/abs/2612.17109)|null|-|
+|**2026-12-10**|**Can Coding Agents Build Search Engines?**|Jianlyu Chen et.al.|[2612.16984](http://arxiv.org/abs/2612.16984)|**[link](https://github.com/zszszszsz/.config)**|-|
+|**2026-12-10**|**The Knowledge-Context Protocol for Chemistry**|Matthew Hart et.al.|[2612.16751](http://arxiv.org/abs/2612.16751)|null|NeurIPS 2026|
+|**2026-12-10**|**MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking**|Boou Jiang et.al.|[2612.16618](http://arxiv.org/abs/2612.16618)|null|-|
+|**2026-12-10**|**From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG**|Jianfeng Ye et.al.|[2612.16401](http://arxiv.org/abs/2612.16401)|null|-|
+|**2026-12-10**|**A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing**|Christian Efraín Maldonado-Sifuentes et.al.|[2612.16054](http://arxiv.org/abs/2612.16054)|null|-|
+|**2026-12-09**|**CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents**|Jinhao Chen et.al.|[2612.15367](http://arxiv.org/abs/2612.15367)|null|AAAI 2027|
+|**2026-12-09**|**DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation**|Renugadevi N et.al.|[2612.15364](http://arxiv.org/abs/2612.15364)|null|-|
+|**2026-12-09**|**Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English**|Mohammad Reza Rasouli Sadr et.al.|[2612.15075](http://arxiv.org/abs/2612.15075)|null|-|
+|**2026-12-09**|**CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval**|Yucan Guo et.al.|[2612.14996](http://arxiv.org/abs/2612.14996)|null|-|
+|**2026-12-09**|**Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches**|Lulwah Al-Harigy et.al.|[2612.14920](http://arxiv.org/abs/2612.14920)|null|-|
+|**2026-12-09**|**SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval**|Sahngmin Yoo et.al.|[2612.14861](http://arxiv.org/abs/2612.14861)|null|-|
+|**2026-12-09**|**Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools**|Bo Yang et.al.|[2612.14857](http://arxiv.org/abs/2612.14857)|null|-|
+|**2026-12-09**|**GRIPS: Evidence-grounded RAG for Sustainable Public Procurement**|Yingqiang Gao et.al.|[2612.14742](http://arxiv.org/abs/2612.14742)|null|-|
+|**2026-12-09**|**Exact Request Reuse for Regression Testing in Retrieval-Augmented Generation**|Umesh Tharuka Malaviarachchi et.al.|[2612.14597](http://arxiv.org/abs/2612.14597)|null|-|
+|**2026-12-09**|**ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization**|Shiyuan Liu et.al.|[2612.14550](http://arxiv.org/abs/2612.14550)|null|AAAI 2027|
+|**2026-12-09**|**Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification**|Manuela Bergau et.al.|[2612.14537](http://arxiv.org/abs/2612.14537)|null|-|
+|**2026-12-09**|**Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation**|Jiacong Zhou et.al.|[2612.14495](http://arxiv.org/abs/2612.14495)|null|-|
+|**2026-12-09**|**ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA**|Xingjian Zhang et.al.|[2612.14415](http://arxiv.org/abs/2612.14415)|null|EACL 2027|
+|**2026-12-09**|**GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding**|Jie Wang et.al.|[2612.14382](http://arxiv.org/abs/2612.14382)|null|-|
+|**2026-12-09**|**BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection**|Xinlong Xu et.al.|[2612.14246](http://arxiv.org/abs/2612.14246)|null|AAAI|
+|**2026-12-09**|**ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis**|Sayantan Pal et.al.|[2612.14245](http://arxiv.org/abs/2612.14245)|null|AAAI 2027|
+|**2026-12-09**|**Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks**|Khalid Shaikh et.al.|[2612.14239](http://arxiv.org/abs/2612.14239)|null|-|
+|**2026-12-10**|**RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data**|Shahira K. C. et.al.|[2612.14150](http://arxiv.org/abs/2612.14150)|null|NeurIPS 2026|
+|**2026-12-08**|**Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies**|Chandan Rajah et.al.|[2612.14093](http://arxiv.org/abs/2612.14093)|null|-|
+|**2026-12-08**|**Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries**|Marko Sladojevic et.al.|[2612.14076](http://arxiv.org/abs/2612.14076)|null|-|
+|**2026-12-08**|**Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance**|Mark Nowak et.al.|[2612.14018](http://arxiv.org/abs/2612.14018)|null|-|
+|**2026-12-08**|**MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking**|Marko Sladojevic et.al.|[2612.13986](http://arxiv.org/abs/2612.13986)|null|-|
+|**2026-12-08**|**Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation**|Sanjali Yadav et.al.|[2612.13965](http://arxiv.org/abs/2612.13965)|null|-|
+|**2026-12-08**|**Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale**|Nicola Cogotti et.al.|[2612.13449](http://arxiv.org/abs/2612.13449)|null|-|
 |**2026-12-04**|**Vision-Language Identity Reranking for Text-to-Image Person Retrieval**|Jiayi Ni et.al.|[2612.07762](http://arxiv.org/abs/2612.07762)|null|-|
 |**2026-12-04**|**EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG**|Jigyansha Jeevan Rout et.al.|[2612.07423](http://arxiv.org/abs/2612.07423)|null|-|
 |**2026-12-04**|**From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation**|Holle Meding et.al.|[2612.07324](http://arxiv.org/abs/2612.07324)|null|-|
@@ -676,7 +706,7 @@
 |**2026-07-22**|**Overview of FinMMEval 2026 Task 2: Multilingual Financial Short-Answer Question Answering**|Zhuohan Xie et.al.|[2607.19867](http://arxiv.org/abs/2607.19867)|null|-|
 |**2026-07-22**|**VizRAG: Enhancing Retrieval-Augmented Generation with Hypergraph Visualization**|Yanbin Wei et.al.|[2607.19830](http://arxiv.org/abs/2607.19830)|null|-|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
 
 ## Agentic AI
 
@@ -713,5 +743,5 @@
 |**2026-11-25**|**PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence**|Haochen Luo et.al.|[2611.34215](http://arxiv.org/abs/2611.34215)|null|-|
 |**2026-11-25**|**Compute-Aware Submodular Online Learning in Open Multi-Agent Systems**|Jing Liu et.al.|[2611.34211](http://arxiv.org/abs/2611.34211)|null|-|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
 
