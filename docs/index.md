@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -257,7 +257,7 @@ layout: default
 |**2026-10-27**|**When Is Additional Retrieval Worthwhile? A Cost-Aware Study of Evidence Gain and Answer Reliability in RAG**|Zhouting Zhao et.al.|[2610.37358](http://arxiv.org/abs/2610.37358)|null|-|
 |**2026-10-27**|**UCVE: Graph Structured Retrieval for Compliance Validation**|Emily Chen et.al.|[2610.37323](http://arxiv.org/abs/2610.37323)|null|EMNLP 2026|
 |**2026-10-27**|**Grounding LLM Agents in Business Processes: Process-Aware Knowledge Graphs for Reliable Multi-Step Service Invocation**|Saiful Khan et.al.|[2610.37242](http://arxiv.org/abs/2610.37242)|null|-|
-|**2026-10-27**|**GraphRAGProv: GraphRAG Meets How-Provenance**|Wadie El Amrani et.al.|[2610.37237](http://arxiv.org/abs/2610.37237)|null|-|
+|**2026-10-27**|**GraphRAGProv: GraphRAG Meets How-Provenance**|Wadie El Amrani et.al.|[2610.37237](http://arxiv.org/abs/2610.37237)|**[link](https://github.com/wadie999/graphragprov)**|-|
 |**2026-10-27**|**TaskBridge: Technical Report for SIGIR 2026 eCommerce Challenge**|Zhiheng Fu et.al.|[2610.37231](http://arxiv.org/abs/2610.37231)|null|SIGIR 2026|
 |**2026-10-27**|**Lossless Compression of Proximity Graph Indexes for Efficient Approximate Nearest Neighbors Search**|Francesco Benocci et.al.|[2610.37176](http://arxiv.org/abs/2610.37176)|null|CIKM 2026|
 |**2026-10-27**|**Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval**|Pasha Abrishamchian et.al.|[2610.37162](http://arxiv.org/abs/2610.37162)|null|CIKM 2026|
