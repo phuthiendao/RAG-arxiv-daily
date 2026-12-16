@@ -1,4 +1,4 @@
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,6 +15,36 @@
 
 |Publish Date|Title|Authors|PDF|Code|Note|
 |---|---|---|---|---|---|
+|**2026-12-15**|**Query Likelihood, Three Decades Later**|Nour Jedidi et.al.|[2612.25077](http://arxiv.org/abs/2612.25077)|null|-|
+|**2026-12-15**|**Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation**|Shovan Roy et.al.|[2612.25038](http://arxiv.org/abs/2612.25038)|null|-|
+|**2026-12-15**|**Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges**|Peichun Hua et.al.|[2612.24877](http://arxiv.org/abs/2612.24877)|null|AAAI 2027|
+|**2026-12-15**|**CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search**|Kejing Lu et.al.|[2612.24657](http://arxiv.org/abs/2612.24657)|null|-|
+|**2026-12-15**|**Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making**|Lujie Zheng et.al.|[2612.23986](http://arxiv.org/abs/2612.23986)|null|-|
+|**2026-12-15**|**GraphWrite-RL: Writable Graph Control with Source-Admissible Reinforcement Learning**|Guoliang Xu et.al.|[2612.23703](http://arxiv.org/abs/2612.23703)|null|AAAI 2027|
+|**2026-12-15**|**R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design**|Qiaochu Xing et.al.|[2612.23698](http://arxiv.org/abs/2612.23698)|null|-|
+|**2026-12-15**|**Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move**|Srinivasa Sai Chava et.al.|[2612.23682](http://arxiv.org/abs/2612.23682)|null|AAAI|
+|**2026-12-15**|**Are LLM Rankers Worth It? Compact Fine-Tuned Rankers on Two Financial Retrieval Tasks**|Yuzhen Hu et.al.|[2612.23681](http://arxiv.org/abs/2612.23681)|null|-|
+|**2026-12-15**|**Beyond Voting: Learning Internal Correction from Answer Competition**|Xu Tang et.al.|[2612.23653](http://arxiv.org/abs/2612.23653)|null|-|
+|**2026-12-13**|**Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input**|Mike Sun et.al.|[2612.23074](http://arxiv.org/abs/2612.23074)|null|-|
+|**2026-12-14**|**BlitzRank++ with Decision Models: Effective Reranking at Lower Cost**|Sahel Sharifymoghaddam et.al.|[2612.22833](http://arxiv.org/abs/2612.22833)|null|-|
+|**2026-12-14**|**FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization**|Jinwei Zhang et.al.|[2612.22775](http://arxiv.org/abs/2612.22775)|null|AAAI 2027|
+|**2026-12-14**|**Adaptive Multimodal Video Retrieval under Resource Constraints for Known-Item Search**|Son Q. D. Phan et.al.|[2612.22728](http://arxiv.org/abs/2612.22728)|null|-|
+|**2026-12-14**|**Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark**|Anton Sokolov et.al.|[2612.22551](http://arxiv.org/abs/2612.22551)|null|-|
+|**2026-12-14**|**QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance**|Haji Gul et.al.|[2612.22469](http://arxiv.org/abs/2612.22469)|null|-|
+|**2026-12-14**|**Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets**|Hyeon-Ho Yang et.al.|[2612.22023](http://arxiv.org/abs/2612.22023)|null|-|
+|**2026-12-14**|**Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation**|Yuhao Ke et.al.|[2612.21865](http://arxiv.org/abs/2612.21865)|null|-|
+|**2026-12-14**|**Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation**|Qiao Liang et.al.|[2612.21696](http://arxiv.org/abs/2612.21696)|null|-|
+|**2026-12-13**|**Evaluating AI Assistants for Scientific Computing with Archi**|Hasan Ozturk et.al.|[2612.21129](http://arxiv.org/abs/2612.21129)|null|-|
+|**2026-12-13**|**Audio Event Retrieval using Latent Sparse Terms**|Reihaneh Iranmanesh et.al.|[2612.20996](http://arxiv.org/abs/2612.20996)|null|ECIR|
+|**2026-12-13**|**Retrieval-Optimal is not Knowledge-Optimal: Disentangled Agentic Search with Confidence Shaping**|Youchao Zhou et.al.|[2612.20834](http://arxiv.org/abs/2612.20834)|null|AAAI 2027|
+|**2026-12-13**|**Test-Time Training for Pretrained LLMs: An Empirical Study of Limited Fast-Weight Utilization**|Jiyeon Kim et.al.|[2612.20740](http://arxiv.org/abs/2612.20740)|null|-|
+|**2026-12-13**|**MSFC: Learning Utility-Aware Context Selection for Tool Calling in Large Language Models**|Shiwei Chen et.al.|[2612.20687](http://arxiv.org/abs/2612.20687)|null|-|
+|**2026-12-13**|**ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant**|Yu-Hsiang Chen et.al.|[2612.20534](http://arxiv.org/abs/2612.20534)|null|-|
+|**2026-12-13**|**Policy-Gated Verifiable Inference for GraphRAG**|AmirAli Hosseini Abrishami et.al.|[2612.20492](http://arxiv.org/abs/2612.20492)|null|-|
+|**2026-12-12**|**Let the Request Read the Memory: Affordable Joint Computation for Implicit Memory Retrieval**|Zitong Shi et.al.|[2612.20088](http://arxiv.org/abs/2612.20088)|null|-|
+|**2026-12-12**|**Casual Queries, Formal Documents: Register Mismatch and Query-Centred Hubs in Dense Retrieval**|François Pachet et.al.|[2612.20045](http://arxiv.org/abs/2612.20045)|null|-|
+|**2026-12-12**|**CoVer: Collaborative Verification with Structured Editing for Aspect Sentiment Triplet Extraction**|Wenna Lai et.al.|[2612.20008](http://arxiv.org/abs/2612.20008)|null|-|
+|**2026-12-12**|**Similar but Not Asserted: RELEVER, a Benchmark for Relation Evidence Retrieval**|Eyal Stolov et.al.|[2612.19826](http://arxiv.org/abs/2612.19826)|null|EACL 2027|
 |**2026-12-10**|**Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments**|Georg Hofmann et.al.|[2612.17109](http://arxiv.org/abs/2612.17109)|null|-|
 |**2026-12-10**|**Can Coding Agents Build Search Engines?**|Jianlyu Chen et.al.|[2612.16984](http://arxiv.org/abs/2612.16984)|**[link](https://github.com/zszszszsz/.config)**|-|
 |**2026-12-10**|**The Knowledge-Context Protocol for Chemistry**|Matthew Hart et.al.|[2612.16751](http://arxiv.org/abs/2612.16751)|null|NeurIPS 2026|
@@ -706,12 +736,42 @@
 |**2026-07-22**|**Overview of FinMMEval 2026 Task 2: Multilingual Financial Short-Answer Question Answering**|Zhuohan Xie et.al.|[2607.19867](http://arxiv.org/abs/2607.19867)|null|-|
 |**2026-07-22**|**VizRAG: Enhancing Retrieval-Augmented Generation with Hypergraph Visualization**|Yanbin Wei et.al.|[2607.19830](http://arxiv.org/abs/2607.19830)|null|-|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 ## Agentic AI
 
 |Publish Date|Title|Authors|PDF|Code|Note|
 |---|---|---|---|---|---|
+|**2026-12-15**|**CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context**|Xuan Zhong Feng et.al.|[2612.25099](http://arxiv.org/abs/2612.25099)|null|-|
+|**2026-12-15**|**AnchorOpt: Structured Runtime Optimization in Agent Harnesses**|Wei Sun et.al.|[2612.25069](http://arxiv.org/abs/2612.25069)|null|-|
+|**2026-12-15**|**Measuring AI Abilities to Conceal and Detect Off Task Actions**|Neev Parikh et.al.|[2612.25063](http://arxiv.org/abs/2612.25063)|null|-|
+|**2026-12-15**|**Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory**|Andrew Ryan et.al.|[2612.25039](http://arxiv.org/abs/2612.25039)|null|-|
+|**2026-12-15**|**Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation**|Shovan Roy et.al.|[2612.25038](http://arxiv.org/abs/2612.25038)|null|-|
+|**2026-12-15**|**BoRSI: Brain-Oriented Recursive Self-Improvement for Agents**|Yanjing Yang et.al.|[2612.24958](http://arxiv.org/abs/2612.24958)|null|-|
+|**2026-12-15**|**When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation**|Atul Dev et.al.|[2612.24920](http://arxiv.org/abs/2612.24920)|null|TMLR 2026|
+|**2026-12-15**|**AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout**|Tianrun Gou et.al.|[2612.24915](http://arxiv.org/abs/2612.24915)|null|-|
+|**2026-12-15**|**Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science**|Chen Jin et.al.|[2612.24873](http://arxiv.org/abs/2612.24873)|null|-|
+|**2026-12-15**|**ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4**|Junyi Gong et.al.|[2612.24774](http://arxiv.org/abs/2612.24774)|null|-|
+|**2026-12-15**|**How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents**|Keita Nishimoto et.al.|[2612.24761](http://arxiv.org/abs/2612.24761)|null|-|
+|**2026-12-15**|**Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL**|Zijing Zhang et.al.|[2612.24687](http://arxiv.org/abs/2612.24687)|null|-|
+|**2026-12-15**|**SEA: Stateful Execution Environment for Conversational Big Data Analytics**|Rohit Kumar et.al.|[2612.24641](http://arxiv.org/abs/2612.24641)|null|NeurIPS 2025|
+|**2026-12-15**|**CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers**|Enhao Huang et.al.|[2612.24625](http://arxiv.org/abs/2612.24625)|null|-|
+|**2026-12-15**|**Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling**|Qiankun Zhong et.al.|[2612.24593](http://arxiv.org/abs/2612.24593)|null|-|
+|**2026-12-15**|**Less Is More: Modern General Agent Paradigm**|Zhai Wenjia et.al.|[2612.24511](http://arxiv.org/abs/2612.24511)|null|-|
+|**2026-12-15**|**From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM**|Carlota de la Vega-Soriano et.al.|[2612.24427](http://arxiv.org/abs/2612.24427)|null|-|
+|**2026-12-15**|**More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows**|Enhao Huang et.al.|[2612.24280](http://arxiv.org/abs/2612.24280)|null|-|
+|**2026-12-15**|**An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining**|Mingkang Zhang et.al.|[2612.24264](http://arxiv.org/abs/2612.24264)|null|-|
+|**2026-12-15**|**WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval**|Yaopeng Yang et.al.|[2612.24260](http://arxiv.org/abs/2612.24260)|null|-|
+|**2026-12-15**|**Reasoning Geometry Guides Agentic Reinforcement Learning**|Yanbiao Ma et.al.|[2612.24136](http://arxiv.org/abs/2612.24136)|null|-|
+|**2026-12-15**|**Measurable planning signals rarely govern action in chain-of-thought language agents**|Yujie Huang et.al.|[2612.24075](http://arxiv.org/abs/2612.24075)|null|-|
+|**2026-12-15**|**Coordinated Participatory Sensing in Cities through Large Language Model Agents**|Xusen Guo et.al.|[2612.23952](http://arxiv.org/abs/2612.23952)|null|-|
+|**2026-12-15**|**An AI scientist for verifiable wireless communications research**|Yuan Guo et.al.|[2612.23943](http://arxiv.org/abs/2612.23943)|null|-|
+|**2026-12-15**|**AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents**|Yundeng Li et.al.|[2612.23942](http://arxiv.org/abs/2612.23942)|null|AAAI 2027|
+|**2026-12-15**|**Names Without Mandates: Who Answers When Machines Act in Someone's Name, from AI Agents to Robots and Autonomous Vehicles**|Hanjing Shi et.al.|[2612.23936](http://arxiv.org/abs/2612.23936)|null|-|
+|**2026-12-15**|**jina-decision-v1: Efficient Decisions from a Token the Language Model Never Generates**|Antonis Krasakis et.al.|[2612.23866](http://arxiv.org/abs/2612.23866)|null|-|
+|**2026-12-15**|**SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents**|Xiangyang Wang et.al.|[2612.23840](http://arxiv.org/abs/2612.23840)|null|-|
+|**2026-12-15**|**From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents**|Harsh Vishwakarma et.al.|[2612.23819](http://arxiv.org/abs/2612.23819)|null|NeurIPS 2026|
+|**2026-12-15**|**Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift**|Shivraj S. Bhatti et.al.|[2612.23805](http://arxiv.org/abs/2612.23805)|null|-|
 |**2026-11-25**|**Attack Policy Selection can Mislead Monitor Evaluators**|Charlie Griffin et.al.|[2611.34934](http://arxiv.org/abs/2611.34934)|null|-|
 |**2026-11-25**|**$μ$ -Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents**|Qihao Lin et.al.|[2611.34920](http://arxiv.org/abs/2611.34920)|null|-|
 |**2026-11-25**|**How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches**|Aakash Goel et.al.|[2611.34875](http://arxiv.org/abs/2611.34875)|null|-|
@@ -743,5 +803,5 @@
 |**2026-11-25**|**PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence**|Haochen Luo et.al.|[2611.34215](http://arxiv.org/abs/2611.34215)|null|-|
 |**2026-11-25**|**Compute-Aware Submodular Online Learning in Open Multi-Agent Systems**|Jing Liu et.al.|[2611.34211](http://arxiv.org/abs/2611.34211)|null|-|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
