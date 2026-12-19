@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.16
+## Updated on 2026.12.19
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,6 +11,26 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code | Note |
 |:---------|:-----------------------|:---------|:------|:------|:------|
+|**2026-12-17**|**J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking**|Minghan Li et.al.|[2612.29110](http://arxiv.org/abs/2612.29110)|null|ECIR 2027|
+|**2026-12-17**|**DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression**|Yixiang Tang et.al.|[2612.28907](http://arxiv.org/abs/2612.28907)|null|-|
+|**2026-12-17**|**How access assignments shape audits of protected vector search**|Sergei Kurilenko et.al.|[2612.28824](http://arxiv.org/abs/2612.28824)|null|-|
+|**2026-12-17**|**QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation**|Mónica Sánchez-Bellido et.al.|[2612.28510](http://arxiv.org/abs/2612.28510)|null|-|
+|**2026-12-17**|**Selecting Conversational History for Retrieval under Tight Context Budgets with ROCC**|Kai Schiffer et.al.|[2612.28417](http://arxiv.org/abs/2612.28417)|null|-|
+|**2026-12-17**|**Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis**|Siqi Miao et.al.|[2612.28290](http://arxiv.org/abs/2612.28290)|null|-|
+|**2026-12-17**|**Consensus-Anchored Expansion for Noise-Resilient Re-ranking**|Nischal Subedi et.al.|[2612.27849](http://arxiv.org/abs/2612.27849)|null|SIGIR 2026|
+|**2026-12-16**|**PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking**|Yupeng Qiu et.al.|[2612.27116](http://arxiv.org/abs/2612.27116)|null|-|
+|**2026-12-16**|**Alambic: Open Medical Rerankers**|Guillaume Béguec et.al.|[2612.26959](http://arxiv.org/abs/2612.26959)|null|-|
+|**2026-12-17**|**EtherWM: Large Video Models for Minute-Long Robot World Modeling**|Shiqin Nie et.al.|[2612.26939](http://arxiv.org/abs/2612.26939)|null|-|
+|**2026-12-16**|**WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search**|Michael Dinzinger et.al.|[2612.26861](http://arxiv.org/abs/2612.26861)|null|-|
+|**2026-12-16**|**Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA**|S. Kawa Atapour et.al.|[2612.26729](http://arxiv.org/abs/2612.26729)|null|-|
+|**2026-12-16**|**Optimizing RAG Performance through Regime-Dependent Causal Modeling**|Wioletta Stobieniecka et.al.|[2612.26285](http://arxiv.org/abs/2612.26285)|null|-|
+|**2026-12-16**|**LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation**|Ruichao Mao et.al.|[2612.26010](http://arxiv.org/abs/2612.26010)|null|-|
+|**2026-12-15**|**Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents**|Xiaoyu Xu et.al.|[2612.25873](http://arxiv.org/abs/2612.25873)|null|-|
+|**2026-12-16**|**Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents**|Raghavendra Thakur et.al.|[2612.25837](http://arxiv.org/abs/2612.25837)|null|NeurIPS 2026|
+|**2026-12-16**|**From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation**|Mehmet Murat Huyut et.al.|[2612.25729](http://arxiv.org/abs/2612.25729)|null|-|
+|**2026-12-15**|**Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering**|Omala Koralage et.al.|[2612.25581](http://arxiv.org/abs/2612.25581)|null|-|
+|**2026-12-15**|**Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR**|Arturo Oncevay et.al.|[2612.25566](http://arxiv.org/abs/2612.25566)|null|-|
+|**2026-12-15**|**CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory**|Marzieh Karimi et.al.|[2612.25402](http://arxiv.org/abs/2612.25402)|null|-|
 |**2026-12-15**|**Query Likelihood, Three Decades Later**|Nour Jedidi et.al.|[2612.25077](http://arxiv.org/abs/2612.25077)|null|-|
 |**2026-12-15**|**Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation**|Shovan Roy et.al.|[2612.25038](http://arxiv.org/abs/2612.25038)|null|-|
 |**2026-12-15**|**Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges**|Peichun Hua et.al.|[2612.24877](http://arxiv.org/abs/2612.24877)|null|AAAI 2027|
