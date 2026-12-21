@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.19
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -264,7 +264,7 @@ layout: default
 |**2026-11-05**|**ZeroRAG: Adaptive Semantic Peer Routing for Decentralized Retrieval-Augmented Generation**|Petru Neague et.al.|[2611.07928](http://arxiv.org/abs/2611.07928)|null|-|
 |**2026-11-05**|**CORE: Coarse-to-Fine Search with Context Management for Deep Research**|Hoang Tran Vuong et.al.|[2611.07859](http://arxiv.org/abs/2611.07859)|null|-|
 |**2026-11-05**|**RIVER: Evidence-guided multi-agent retrieval for enzyme--reaction discovery**|Yifan Chang et.al.|[2611.07757](http://arxiv.org/abs/2611.07757)|null|-|
-|**2026-11-05**|**MEMOIR: A Training-Free Memory Lifecycle for Long-Horizon LLM Agents**|Mayank Anand et.al.|[2611.07631](http://arxiv.org/abs/2611.07631)|null|-|
+|**2026-11-05**|**MEMOIR: A Training-Free Memory Lifecycle for Long-Horizon LLM Agents**|Mayank Anand et.al.|[2611.07631](http://arxiv.org/abs/2611.07631)|**[link](https://github.com/AnandMayank/MEMOIR)**|-|
 |**2026-11-05**|**CacheGraft: Enhancing Retrieval-Augmented Generation via Latent-Space Document Enrichment**|Vihan Lakshman et.al.|[2611.07393](http://arxiv.org/abs/2611.07393)|null|CIKM 2026|
 |**2026-11-04**|**TileQuant: Tile as the Precision-Allocation Unit for LLM Mixed-Precision Post-Training Quantization**|Hanzhi Zhang et.al.|[2611.07217](http://arxiv.org/abs/2611.07217)|null|-|
 |**2026-11-03**|**Octopus: One Brain, Many Branches for Latent-KV Multi-Agent Reinforcement Learning**|Tianming Sha et.al.|[2611.06956](http://arxiv.org/abs/2611.06956)|null|-|

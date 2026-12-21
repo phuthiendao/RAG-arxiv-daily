@@ -1,4 +1,4 @@
-## Updated on 2026.12.19
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -20,7 +20,7 @@
 |**2026-12-17**|**How access assignments shape audits of protected vector search**|Sergei Kurilenko et.al.|[2612.28824](http://arxiv.org/abs/2612.28824)|null|-|
 |**2026-12-17**|**QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation**|Mónica Sánchez-Bellido et.al.|[2612.28510](http://arxiv.org/abs/2612.28510)|null|-|
 |**2026-12-17**|**Selecting Conversational History for Retrieval under Tight Context Budgets with ROCC**|Kai Schiffer et.al.|[2612.28417](http://arxiv.org/abs/2612.28417)|null|-|
-|**2026-12-17**|**Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis**|Siqi Miao et.al.|[2612.28290](http://arxiv.org/abs/2612.28290)|null|-|
+|**2026-12-17**|**Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis**|Siqi Miao et.al.|[2612.28290](http://arxiv.org/abs/2612.28290)|**[link](https://github.com/cirrus-agents/cirrus-search)**|-|
 |**2026-12-17**|**Consensus-Anchored Expansion for Noise-Resilient Re-ranking**|Nischal Subedi et.al.|[2612.27849](http://arxiv.org/abs/2612.27849)|null|SIGIR 2026|
 |**2026-12-16**|**PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking**|Yupeng Qiu et.al.|[2612.27116](http://arxiv.org/abs/2612.27116)|null|-|
 |**2026-12-16**|**Alambic: Open Medical Rerankers**|Guillaume Béguec et.al.|[2612.26959](http://arxiv.org/abs/2612.26959)|null|-|
@@ -756,7 +756,7 @@
 |**2026-07-22**|**Overview of FinMMEval 2026 Task 2: Multilingual Financial Short-Answer Question Answering**|Zhuohan Xie et.al.|[2607.19867](http://arxiv.org/abs/2607.19867)|null|-|
 |**2026-07-22**|**VizRAG: Enhancing Retrieval-Augmented Generation with Hypergraph Visualization**|Yanbin Wei et.al.|[2607.19830](http://arxiv.org/abs/2607.19830)|null|-|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Agentic AI
 
@@ -823,5 +823,5 @@
 |**2026-11-25**|**PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence**|Haochen Luo et.al.|[2611.34215](http://arxiv.org/abs/2611.34215)|null|-|
 |**2026-11-25**|**Compute-Aware Submodular Online Learning in Open Multi-Agent Systems**|Jing Liu et.al.|[2611.34211](http://arxiv.org/abs/2611.34211)|null|-|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
