@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,6 +11,25 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code | Note |
 |:---------|:-----------------------|:---------|:------|:------|:------|
+|**2026-12-20**|**ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval**|Van-Truong Le et.al.|[2612.32971](http://arxiv.org/abs/2612.32971)|null|-|
+|**2026-12-20**|**Revisiting Project Experience for Organizational Learning: A Temporally Constrained Multimodal Retrieval Framework**|Takato Yasuno et.al.|[2612.32962](http://arxiv.org/abs/2612.32962)|null|-|
+|**2026-12-19**|**MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation**|Jianhan Liao et.al.|[2612.32455](http://arxiv.org/abs/2612.32455)|**[link](https://github.com/SII-ljh/MANTA)**|ICLR 2027|
+|**2026-12-19**|**Constella: Reducing the Cost of Dense Retrieval on a Frozen Index**|Dylan Couzon et.al.|[2612.32363](http://arxiv.org/abs/2612.32363)|null|-|
+|**2026-12-19**|**What Passage-Level Judges Cannot See: Outcome Signals for Corpus-Level Questions**|Paidi Geetesh Chandra et.al.|[2612.32306](http://arxiv.org/abs/2612.32306)|null|AAAI 2027|
+|**2026-12-19**|**ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation**|Fabian Karl et.al.|[2612.32148](http://arxiv.org/abs/2612.32148)|**[link](https://github.com/FKarl/anchor)**|-|
+|**2026-12-19**|**PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG**|Senem Işık et.al.|[2612.31845](http://arxiv.org/abs/2612.31845)|null|-|
+|**2026-12-18**|**Reinforcement Learning for AI Agents with Frozen LLMs**|Pranshu Chaurasia et.al.|[2612.31743](http://arxiv.org/abs/2612.31743)|null|-|
+|**2026-12-18**|**Query exposure and ranking fidelity in policy-controlled vector search**|Sergei Kurilenko et.al.|[2612.31581](http://arxiv.org/abs/2612.31581)|null|-|
+|**2026-12-18**|**Advances in Visual Document Retrieval: Architectures, Benchmarks, and Challenges**|Pranshu Chaurasia et.al.|[2612.31527](http://arxiv.org/abs/2612.31527)|null|-|
+|**2026-12-18**|**Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation**|Songwei Dong et.al.|[2612.30830](http://arxiv.org/abs/2612.30830)|null|TMLR 2026|
+|**2026-12-18**|**What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores**|Zehao Lin et.al.|[2612.30549](http://arxiv.org/abs/2612.30549)|null|-|
+|**2026-12-18**|**SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits**|Tishya Sarma Sarkar et.al.|[2612.30548](http://arxiv.org/abs/2612.30548)|null|-|
+|**2026-12-18**|**Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation**|Kevin Yang et.al.|[2612.30279](http://arxiv.org/abs/2612.30279)|null|ICLR 2027|
+|**2026-12-18**|**IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory**|Yilin Zhang et.al.|[2612.30095](http://arxiv.org/abs/2612.30095)|null|-|
+|**2026-12-18**|**When Does Reranking Resolve Conflicts in Conversational Memory?**|Jinhu Qi et.al.|[2612.30091](http://arxiv.org/abs/2612.30091)|null|-|
+|**2026-12-18**|**KNIT: Recovering the Passage That Top-k Truncation Cuts**|Zongye Lyu et.al.|[2612.30020](http://arxiv.org/abs/2612.30020)|null|-|
+|**2026-12-18**|**TRIM: Training-Free Retrieval from Intermediate Model States**|Runpu Wang et.al.|[2612.29933](http://arxiv.org/abs/2612.29933)|null|-|
+|**2026-12-17**|**Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer**|Yuxi Huang et.al.|[2612.29601](http://arxiv.org/abs/2612.29601)|null|-|
 |**2026-12-17**|**J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking**|Minghan Li et.al.|[2612.29110](http://arxiv.org/abs/2612.29110)|null|ECIR 2027|
 |**2026-12-17**|**DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression**|Yixiang Tang et.al.|[2612.28907](http://arxiv.org/abs/2612.28907)|null|-|
 |**2026-12-17**|**How access assignments shape audits of protected vector search**|Sergei Kurilenko et.al.|[2612.28824](http://arxiv.org/abs/2612.28824)|null|-|
