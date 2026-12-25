@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.22
+## Updated on 2026.12.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,6 +11,36 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code | Note |
 |:---------|:-----------------------|:---------|:------|:------|:------|
+|**2026-12-24**|**Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS**|Jyoti Leeka et.al.|[2612.40654](http://arxiv.org/abs/2612.40654)|null|-|
+|**2026-12-24**|**GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine**|Yeongji Noh et.al.|[2612.40121](http://arxiv.org/abs/2612.40121)|null|-|
+|**2026-12-24**|**What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval**|Keerthi Koneru et.al.|[2612.40094](http://arxiv.org/abs/2612.40094)|null|AAAI 2027|
+|**2026-12-23**|**GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation**|Haji Gul et.al.|[2612.39857](http://arxiv.org/abs/2612.39857)|null|-|
+|**2026-12-23**|**HandyMem: A Live Conversational Memory System for Edge Devices**|Jiayi Chen et.al.|[2612.39825](http://arxiv.org/abs/2612.39825)|null|-|
+|**2026-12-23**|**ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning**|Harish Santhanalakshmi Ganesan et.al.|[2612.39531](http://arxiv.org/abs/2612.39531)|null|-|
+|**2026-12-23**|**E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation**|Pranav Vinodh et.al.|[2612.39410](http://arxiv.org/abs/2612.39410)|null|-|
+|**2026-12-23**|**Quantize, Repair, Check: How Far LLM Embedders and Rerankers Can Go Below 16 Bits**|Lorenz Wendlinger et.al.|[2612.39298](http://arxiv.org/abs/2612.39298)|null|WSDM 2027|
+|**2026-12-23**|**BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning**|Withanage Bhagya Madushani Perera et.al.|[2612.39217](http://arxiv.org/abs/2612.39217)|null|-|
+|**2026-12-23**|**Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG**|Tendai Mukande et.al.|[2612.39079](http://arxiv.org/abs/2612.39079)|null|-|
+|**2026-12-23**|**DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation**|Andrew Brown et.al.|[2612.38955](http://arxiv.org/abs/2612.38955)|null|-|
+|**2026-12-23**|**Linear Indexer: Understanding and Accelerating DeepSeek Sparse Attention**|Wangyun Gu et.al.|[2612.38694](http://arxiv.org/abs/2612.38694)|null|ICLR 2027|
+|**2026-12-23**|**When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search**|Takumi Yamaguchi et.al.|[2612.38552](http://arxiv.org/abs/2612.38552)|null|AAAI 2027|
+|**2026-12-23**|**BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation**|Tingkai Mu et.al.|[2612.38516](http://arxiv.org/abs/2612.38516)|null|-|
+|**2026-12-23**|**Composed Document Image Retrieval via Edit-Localized Patch Prediction**|Samyak Rawlekar et.al.|[2612.38339](http://arxiv.org/abs/2612.38339)|null|-|
+|**2026-12-23**|**Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task**|Sijie Tao et.al.|[2612.38304](http://arxiv.org/abs/2612.38304)|null|-|
+|**2026-12-22**|**Mapper-Based Chunking for Retrieval-Augmented Generation: A Topological Approach to Text Segmentation**|Yilber Díaz Morera et.al.|[2612.37936](http://arxiv.org/abs/2612.37936)|null|-|
+|**2026-12-22**|**Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions**|Thiago B. Pereira et.al.|[2612.37853](http://arxiv.org/abs/2612.37853)|null|-|
+|**2026-12-22**|**Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors**|Seth Ockerman et.al.|[2612.37646](http://arxiv.org/abs/2612.37646)|null|-|
+|**2026-12-22**|**HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering**|Hanqi Su et.al.|[2612.37492](http://arxiv.org/abs/2612.37492)|null|-|
+|**2026-12-22**|**Experience-Guided Behavior Adaptation for Large Language Models**|Iknoor Singh et.al.|[2612.37377](http://arxiv.org/abs/2612.37377)|null|ICML 2026|
+|**2026-12-22**|**Info-Store: Multimodal Information Stores for Long Context Compression**|Anastasios Tsetsilas et.al.|[2612.37363](http://arxiv.org/abs/2612.37363)|null|-|
+|**2026-12-22**|**Recursive Label-Driven Retrieval for Multi-Hop Question Answering**|Sara Mazaheri et.al.|[2612.37322](http://arxiv.org/abs/2612.37322)|null|-|
+|**2026-12-22**|**When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?**|Chang Wu et.al.|[2612.37294](http://arxiv.org/abs/2612.37294)|null|-|
+|**2026-12-22**|**Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism**|Yahya Momtaz et.al.|[2612.37218](http://arxiv.org/abs/2612.37218)|null|-|
+|**2026-12-22**|**MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters**|Dongxu Yang et.al.|[2612.37124](http://arxiv.org/abs/2612.37124)|null|-|
+|**2026-12-22**|**HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval**|Shuning Tang et.al.|[2612.36907](http://arxiv.org/abs/2612.36907)|null|-|
+|**2026-12-22**|**Title Anchors Help, Tested Co-occurrence Edges Do Not: A Component Analysis of LLM-Free Entity Graphs on Wikipedia Multi-Hop Benchmarks**|Yawar Azad et.al.|[2612.36692](http://arxiv.org/abs/2612.36692)|null|-|
+|**2026-12-22**|**GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings**|Zahra Bayramli et.al.|[2612.36676](http://arxiv.org/abs/2612.36676)|null|-|
+|**2026-12-24**|**CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction**|Wenzhuo Fan et.al.|[2612.36662](http://arxiv.org/abs/2612.36662)|null|-|
 |**2026-12-20**|**ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval**|Van-Truong Le et.al.|[2612.32971](http://arxiv.org/abs/2612.32971)|null|-|
 |**2026-12-20**|**Revisiting Project Experience for Organizational Learning: A Temporally Constrained Multimodal Retrieval Framework**|Takato Yasuno et.al.|[2612.32962](http://arxiv.org/abs/2612.32962)|null|-|
 |**2026-12-19**|**MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation**|Jianhan Liao et.al.|[2612.32455](http://arxiv.org/abs/2612.32455)|**[link](https://github.com/SII-ljh/MANTA)**|ICLR 2027|
@@ -775,6 +805,36 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code | Note |
 |:---------|:-----------------------|:---------|:------|:------|:------|
+|**2026-12-24**|**Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents**|Chethana Prasad Kabgere et.al.|[2612.40764](http://arxiv.org/abs/2612.40764)|null|WWW 2027|
+|**2026-12-24**|**A $^{4}$ : Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution**|Han Ding et.al.|[2612.40763](http://arxiv.org/abs/2612.40763)|null|-|
+|**2026-12-24**|**Authorization-Preserving Context for AI Agents**|Genliang Zhu et.al.|[2612.40743](http://arxiv.org/abs/2612.40743)|null|-|
+|**2026-12-24**|**Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked**|Yu Wang et.al.|[2612.40708](http://arxiv.org/abs/2612.40708)|null|-|
+|**2026-12-24**|**BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests**|Yixuan Tang et.al.|[2612.40707](http://arxiv.org/abs/2612.40707)|null|-|
+|**2026-12-24**|**Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory**|Taiwu Yao et.al.|[2612.40671](http://arxiv.org/abs/2612.40671)|null|-|
+|**2026-12-24**|**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**|Li Shi et.al.|[2612.40648](http://arxiv.org/abs/2612.40648)|null|-|
+|**2026-12-24**|**Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory**|Cheng Liu et.al.|[2612.40629](http://arxiv.org/abs/2612.40629)|null|-|
+|**2026-12-24**|**Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists**|Zijing Wu et.al.|[2612.40577](http://arxiv.org/abs/2612.40577)|null|-|
+|**2026-12-24**|**MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing**|Li Wang et.al.|[2612.40565](http://arxiv.org/abs/2612.40565)|null|-|
+|**2026-12-24**|**WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?**|WorldEngine AI Inc. et.al.|[2612.40532](http://arxiv.org/abs/2612.40532)|null|-|
+|**2026-12-24**|**Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory**|Haotian Chen et.al.|[2612.40465](http://arxiv.org/abs/2612.40465)|null|-|
+|**2026-12-24**|**Titrate: Evaluating LLM agents with fewer executions**|Junda He et.al.|[2612.40453](http://arxiv.org/abs/2612.40453)|null|ICLR 2027|
+|**2026-12-24**|**Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis**|Yifan He et.al.|[2612.40441](http://arxiv.org/abs/2612.40441)|null|-|
+|**2026-12-24**|**Domo: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection**|Yoon Jeong Cha et.al.|[2612.40436](http://arxiv.org/abs/2612.40436)|null|-|
+|**2026-12-24**|**Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection**|Wei Ma et.al.|[2612.40396](http://arxiv.org/abs/2612.40396)|null|ICSE 2027|
+|**2026-12-24**|**DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma**|Xiangyu Wen et.al.|[2612.40388](http://arxiv.org/abs/2612.40388)|null|-|
+|**2026-12-24**|**Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design**|Eleanor Brosius et.al.|[2612.40340](http://arxiv.org/abs/2612.40340)|null|-|
+|**2026-12-24**|**Continuous Compliance and Automated Assurance for Agentic AI Systems**|Abdeljalil Beniiche et.al.|[2612.40308](http://arxiv.org/abs/2612.40308)|null|-|
+|**2026-12-24**|**SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents**|Shenshen Gao et.al.|[2612.40302](http://arxiv.org/abs/2612.40302)|null|-|
+|**2026-12-24**|**Improving Attacks on Agents with Adversarial Decision Support**|Roman Belaire et.al.|[2612.40277](http://arxiv.org/abs/2612.40277)|null|-|
+|**2026-12-24**|**Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift**|Taolin Zhang et.al.|[2612.40208](http://arxiv.org/abs/2612.40208)|null|-|
+|**2026-12-24**|**LiveDraft: Speculative Revision for Streaming Vision-Language Inference**|Pengan Chen et.al.|[2612.40183](http://arxiv.org/abs/2612.40183)|null|-|
+|**2026-12-24**|**Adaptive Macro Learning**|Richa Rastogi et.al.|[2612.40148](http://arxiv.org/abs/2612.40148)|null|NeurIPS 2026|
+|**2026-12-24**|**Agentic AI in Project Management**|Carlos J. Costa et.al.|[2612.40131](http://arxiv.org/abs/2612.40131)|null|-|
+|**2026-12-24**|**State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs**|Yiheng Sun et.al.|[2612.40097](http://arxiv.org/abs/2612.40097)|null|-|
+|**2026-12-23**|**MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory**|Amin Nikanjam et.al.|[2612.40020](http://arxiv.org/abs/2612.40020)|null|ICSE 2027|
+|**2026-12-23**|**Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts**|Arman Sarvardin et.al.|[2612.39960](http://arxiv.org/abs/2612.39960)|null|-|
+|**2026-12-23**|**What Makes an LLM Swarm Police Itself?**|Sai Hari Krishnan Gopikrishnan et.al.|[2612.39946](http://arxiv.org/abs/2612.39946)|null|-|
+|**2026-12-23**|**GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning**|Mohamed Atef Abouelhadid et.al.|[2612.39907](http://arxiv.org/abs/2612.39907)|null|-|
 |**2026-12-15**|**CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context**|Xuan Zhong Feng et.al.|[2612.25099](http://arxiv.org/abs/2612.25099)|null|-|
 |**2026-12-15**|**AnchorOpt: Structured Runtime Optimization in Agent Harnesses**|Wei Sun et.al.|[2612.25069](http://arxiv.org/abs/2612.25069)|null|-|
 |**2026-12-15**|**Measuring AI Abilities to Conceal and Detect Off Task Actions**|Neev Parikh et.al.|[2612.25063](http://arxiv.org/abs/2612.25063)|null|-|
