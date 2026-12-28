@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.25
+## Updated on 2026.12.28
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,6 +11,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code | Note |
 |:---------|:-----------------------|:---------|:------|:------|:------|
+|**2026-12-24**|**Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure**|Guanlin Mo et.al.|[2612.41435](http://arxiv.org/abs/2612.41435)|null|-|
+|**2026-12-24**|**DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**|Tyler Morris et.al.|[2612.41344](http://arxiv.org/abs/2612.41344)|null|-|
+|**2026-12-24**|**A Progressively Compensated Linear Indexer for Sparse Attention**|Gramsci Li et.al.|[2612.41318](http://arxiv.org/abs/2612.41318)|**[link](https://github.com/gramsci-in-oct/PCLI)**|-|
+|**2026-12-24**|**HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models**|Xuerui Qiu et.al.|[2612.41283](http://arxiv.org/abs/2612.41283)|null|ICLR 2027|
+|**2026-12-24**|**Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design**|Jinsu Ra et.al.|[2612.40937](http://arxiv.org/abs/2612.40937)|null|-|
+|**2026-12-24**|**Predicting Chain-of-Thought Correctness from Trajectory Geometry**|Arjun Balaji et.al.|[2612.40886](http://arxiv.org/abs/2612.40886)|null|-|
+|**2026-12-24**|**TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities**|Lia Draetta et.al.|[2612.40836](http://arxiv.org/abs/2612.40836)|null|-|
 |**2026-12-24**|**Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS**|Jyoti Leeka et.al.|[2612.40654](http://arxiv.org/abs/2612.40654)|null|-|
 |**2026-12-24**|**GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine**|Yeongji Noh et.al.|[2612.40121](http://arxiv.org/abs/2612.40121)|null|-|
 |**2026-12-24**|**What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval**|Keerthi Koneru et.al.|[2612.40094](http://arxiv.org/abs/2612.40094)|null|AAAI 2027|
@@ -805,6 +812,26 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code | Note |
 |:---------|:-----------------------|:---------|:------|:------|:------|
+|**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[2612.41450](http://arxiv.org/abs/2612.41450)|null|-|
+|**2026-12-24**|**Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure**|Guanlin Mo et.al.|[2612.41435](http://arxiv.org/abs/2612.41435)|null|-|
+|**2026-12-24**|**Finite Groups have no Nontrivial Periodic Automorphism Towers**|Hazel Mak et.al.|[2612.41408](http://arxiv.org/abs/2612.41408)|null|-|
+|**2026-12-24**|**Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss**|Mehmet Iscan et.al.|[2612.41406](http://arxiv.org/abs/2612.41406)|null|-|
+|**2026-12-24**|**Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses**|Muchan Deng et.al.|[2612.41397](http://arxiv.org/abs/2612.41397)|null|-|
+|**2026-12-24**|**RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents**|Yingxin Li et.al.|[2612.41368](http://arxiv.org/abs/2612.41368)|null|-|
+|**2026-12-24**|**Patch-Conditioned Regression Recovery from Partial Success in Coding Agents**|Lang Hong Nguyet Anh et.al.|[2612.41320](http://arxiv.org/abs/2612.41320)|null|AAMAS 2027|
+|**2026-12-24**|**When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State**|Muralidhar Kurni et.al.|[2612.41317](http://arxiv.org/abs/2612.41317)|null|-|
+|**2026-12-24**|**Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents**|Suyang Xi et.al.|[2612.41292](http://arxiv.org/abs/2612.41292)|null|-|
+|**2026-12-24**|**3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements**|Yuanhang Xiao et.al.|[2612.41291](http://arxiv.org/abs/2612.41291)|null|-|
+|**2026-12-24**|**Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It**|Aymen Fakhreddine et.al.|[2612.41276](http://arxiv.org/abs/2612.41276)|null|AAAI 2027|
+|**2026-12-24**|**Evolving Agent Expertise from Conversational Feedback**|Changyue Wang et.al.|[2612.41207](http://arxiv.org/abs/2612.41207)|null|-|
+|**2026-12-24**|**Clarification Timing under a Fixed Search Budget**|Zhimei Chen et.al.|[2612.41080](http://arxiv.org/abs/2612.41080)|null|WSDM 2027|
+|**2026-12-24**|**Decomposing the Residue of Deletion Requests in Agent Memory**|Zhimei Chen et.al.|[2612.41075](http://arxiv.org/abs/2612.41075)|null|WSDM 2027|
+|**2026-12-24**|**Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty**|Guoquan Qi et.al.|[2612.41020](http://arxiv.org/abs/2612.41020)|null|-|
+|**2026-12-24**|**EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?**|Xiangjin Hu et.al.|[2612.41016](http://arxiv.org/abs/2612.41016)|null|-|
+|**2026-12-24**|**Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents**|Xiaoyu Li et.al.|[2612.41014](http://arxiv.org/abs/2612.41014)|null|-|
+|**2026-12-24**|**Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents**|Yannick Limmer et.al.|[2612.40924](http://arxiv.org/abs/2612.40924)|null|-|
+|**2026-12-24**|**How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents**|Masatoshi Hanai et.al.|[2612.40874](http://arxiv.org/abs/2612.40874)|null|AAAI 2027|
+|**2026-12-24**|**DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy**|Yuxiao Cheng et.al.|[2612.40869](http://arxiv.org/abs/2612.40869)|null|-|
 |**2026-12-24**|**Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents**|Chethana Prasad Kabgere et.al.|[2612.40764](http://arxiv.org/abs/2612.40764)|null|WWW 2027|
 |**2026-12-24**|**A $^{4}$ : Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution**|Han Ding et.al.|[2612.40763](http://arxiv.org/abs/2612.40763)|null|-|
 |**2026-12-24**|**Authorization-Preserving Context for AI Agents**|Genliang Zhu et.al.|[2612.40743](http://arxiv.org/abs/2612.40743)|null|-|
