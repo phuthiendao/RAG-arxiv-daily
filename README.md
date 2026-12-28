@@ -233,7 +233,7 @@
 |**2026-11-24**|**Unjamming Deferrals: Supporting Students Through JAMN Bot, a Mobile RAG-Grounded Policy Assistant**|Mark Farinas et.al.|[2611.32266](http://arxiv.org/abs/2611.32266)|null|-|
 |**2026-11-24**|**OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval**|Zifei Wang et.al.|[2611.32203](http://arxiv.org/abs/2611.32203)|null|-|
 |**2026-11-24**|**SPARQL-Planned Single-Hop Traversal over a Live Knowledge Graph for Multi-Hop Question Answering**|Priyesh Vakharia et.al.|[2611.31771](http://arxiv.org/abs/2611.31771)|null|EACL 2027|
-|**2026-11-23**|**BRAG: Bayesian Retrieval Augmented Generation**|Javier Movellan et.al.|[2611.31656](http://arxiv.org/abs/2611.31656)|null|-|
+|**2026-11-23**|**BRAG: Bayesian Retrieval Augmented Generation**|Javier Movellan et.al.|[2611.31656](http://arxiv.org/abs/2611.31656)|**[link](https://github.com/TeraSystemsAI/brag-evidence-governed-rag)**|-|
 |**2026-11-23**|**From Local Errors to System Failures: Modeling and Benchmarking Error Propagation in Multi-Agent LLM Systems**|Wenlong Yu et.al.|[2611.31063](http://arxiv.org/abs/2611.31063)|null|-|
 |**2026-11-23**|**Automatic Occupational Coding through Retrieval-Augmented Generation**|Mathijs A. Langezaal et.al.|[2611.31051](http://arxiv.org/abs/2611.31051)|null|-|
 |**2026-11-23**|**SuSi-RAG: A Hybrid Graph RAG for Equipment Maintenance**|Hansi Zhang et.al.|[2611.30588](http://arxiv.org/abs/2611.30588)|null|-|
@@ -367,7 +367,7 @@
 |**2026-10-27**|**When Is Additional Retrieval Worthwhile? A Cost-Aware Study of Evidence Gain and Answer Reliability in RAG**|Zhouting Zhao et.al.|[2610.37358](http://arxiv.org/abs/2610.37358)|null|-|
 |**2026-10-27**|**UCVE: Graph Structured Retrieval for Compliance Validation**|Emily Chen et.al.|[2610.37323](http://arxiv.org/abs/2610.37323)|null|EMNLP 2026|
 |**2026-10-27**|**Grounding LLM Agents in Business Processes: Process-Aware Knowledge Graphs for Reliable Multi-Step Service Invocation**|Saiful Khan et.al.|[2610.37242](http://arxiv.org/abs/2610.37242)|null|-|
-|**2026-10-27**|**GraphRAGProv: GraphRAG Meets How-Provenance**|Wadie El Amrani et.al.|[2610.37237](http://arxiv.org/abs/2610.37237)|null|-|
+|**2026-10-27**|**GraphRAGProv: GraphRAG Meets How-Provenance**|Wadie El Amrani et.al.|[2610.37237](http://arxiv.org/abs/2610.37237)|**[link](https://github.com/wadie999/graphragprov)**|-|
 |**2026-10-27**|**TaskBridge: Technical Report for SIGIR 2026 eCommerce Challenge**|Zhiheng Fu et.al.|[2610.37231](http://arxiv.org/abs/2610.37231)|null|SIGIR 2026|
 |**2026-10-27**|**Lossless Compression of Proximity Graph Indexes for Efficient Approximate Nearest Neighbors Search**|Francesco Benocci et.al.|[2610.37176](http://arxiv.org/abs/2610.37176)|null|CIKM 2026|
 |**2026-10-27**|**Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval**|Pasha Abrishamchian et.al.|[2610.37162](http://arxiv.org/abs/2610.37162)|null|CIKM 2026|
