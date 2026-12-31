@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.28
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,6 +11,36 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code | Note |
 |:---------|:-----------------------|:---------|:------|:------|:------|
+|**2026-12-30**|**Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations**|Tz-Huan Hsu et.al.|[2612.48794](http://arxiv.org/abs/2612.48794)|null|-|
+|**2026-12-30**|**Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory**|Konstantinos Sarantinos et.al.|[2612.48768](http://arxiv.org/abs/2612.48768)|null|-|
+|**2026-12-30**|**Two Failure Modes, Two Judges: Breaking the Plausibility Catch-22 in Context-Aware Decoding**|Shengxi Zhang et.al.|[2612.48742](http://arxiv.org/abs/2612.48742)|null|-|
+|**2026-12-30**|**TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System**|Lorenzo Mannocci et.al.|[2612.48712](http://arxiv.org/abs/2612.48712)|null|-|
+|**2026-12-30**|**Trust, Override, or Refine? Rethinking Actor-Verifier Collaboration for GUI Grounding**|Qian Zha et.al.|[2612.48395](http://arxiv.org/abs/2612.48395)|null|-|
+|**2026-12-30**|**Better Pass@k, Worse Decisions: Identifiability and Auditing of Verifier-Guided Selection**|Yuhan Rui et.al.|[2612.48338](http://arxiv.org/abs/2612.48338)|null|-|
+|**2026-12-30**|**Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries**|Adi Simhi et.al.|[2612.48158](http://arxiv.org/abs/2612.48158)|null|-|
+|**2026-12-30**|**Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios**|Chenfeng Xu et.al.|[2612.48147](http://arxiv.org/abs/2612.48147)|null|-|
+|**2026-12-30**|**Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior**|Duo Zhang et.al.|[2612.48125](http://arxiv.org/abs/2612.48125)|null|-|
+|**2026-12-30**|**Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers**|Seungwon Ha et.al.|[2612.47634](http://arxiv.org/abs/2612.47634)|null|-|
+|**2026-12-30**|**xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models**|Young-Seok Kweon et.al.|[2612.47513](http://arxiv.org/abs/2612.47513)|null|-|
+|**2026-12-29**|**Reason2Vec: Dense Retrievers Can Teach Themselves with LLM Reasoning**|Abdelrahman Abdallah et.al.|[2612.47471](http://arxiv.org/abs/2612.47471)|null|-|
+|**2026-12-29**|**Executable guideline graphs improve large language model decision making in acute myeloid leukaemia**|Shiyao Xie et.al.|[2612.47207](http://arxiv.org/abs/2612.47207)|null|-|
+|**2026-12-30**|**Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding**|Jikai Wang et.al.|[2612.47059](http://arxiv.org/abs/2612.47059)|null|-|
+|**2026-12-29**|**Evaluation Targets, Source Composition, and Candidate Limits in FEVER Retrieval**|Takahiro Tsuchiya et.al.|[2612.46836](http://arxiv.org/abs/2612.46836)|null|-|
+|**2026-12-29**|**The Surface-Similarity Bias in Mind and Machine: A Two-Stage Test of Analogical Retrieval in Criminal Intelligence Reports**|Fabiano C. Rocha et.al.|[2612.46721](http://arxiv.org/abs/2612.46721)|null|-|
+|**2026-12-29**|**TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations**|Zhengda Jin et.al.|[2612.46241](http://arxiv.org/abs/2612.46241)|null|-|
+|**2026-12-28**|**TitleBridge: Recovering Missing Documents for Two-Hop Retrieval with Title Mentions**|Xiao Yue et.al.|[2612.45681](http://arxiv.org/abs/2612.45681)|null|-|
+|**2026-12-28**|**A Second Look at System One: What Reranking Benchmarks Miss**|Michael Iannelli et.al.|[2612.45640](http://arxiv.org/abs/2612.45640)|null|-|
+|**2026-12-28**|**ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation**|Guangrui Xie et.al.|[2612.45556](http://arxiv.org/abs/2612.45556)|null|-|
+|**2026-12-28**|**How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System**|Yue Zhang et.al.|[2612.45484](http://arxiv.org/abs/2612.45484)|null|-|
+|**2026-12-28**|**Extracting a Bit More from Microscaling Formats**|Ian Colbert et.al.|[2612.45276](http://arxiv.org/abs/2612.45276)|null|-|
+|**2026-12-28**|**Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG**|Marawan Yakout et.al.|[2612.45247](http://arxiv.org/abs/2612.45247)|null|-|
+|**2026-12-28**|**Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning**|Hongyi Cen et.al.|[2612.44789](http://arxiv.org/abs/2612.44789)|null|-|
+|**2026-12-28**|**QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement**|Yang Wei et.al.|[2612.44536](http://arxiv.org/abs/2612.44536)|null|-|
+|**2026-12-28**|**Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention**|Rohun Agrawal et.al.|[2612.44477](http://arxiv.org/abs/2612.44477)|null|-|
+|**2026-12-28**|**Gumbo: Gumbel Optimized High-Temperature Speculative Sampling**|Jonah Wonkyu Yi et.al.|[2612.44440](http://arxiv.org/abs/2612.44440)|null|NeurIPS 2026|
+|**2026-12-28**|**Weaving the Web at Scale: A Data Probing Study on Document Relations for Long-Context and Beyond**|Hamed Bonab et.al.|[2612.44256](http://arxiv.org/abs/2612.44256)|null|-|
+|**2026-12-28**|**InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory**|Suozhao Ji et.al.|[2612.44183](http://arxiv.org/abs/2612.44183)|null|-|
+|**2026-12-28**|**Learning to Walk Knowledge Graphs for Long-Document Retrieval**|Rahul Rampure et.al.|[2612.44061](http://arxiv.org/abs/2612.44061)|null|-|
 |**2026-12-24**|**Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure**|Guanlin Mo et.al.|[2612.41435](http://arxiv.org/abs/2612.41435)|null|-|
 |**2026-12-24**|**DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**|Tyler Morris et.al.|[2612.41344](http://arxiv.org/abs/2612.41344)|null|-|
 |**2026-12-24**|**A Progressively Compensated Linear Indexer for Sparse Attention**|Gramsci Li et.al.|[2612.41318](http://arxiv.org/abs/2612.41318)|**[link](https://github.com/gramsci-in-oct/PCLI)**|-|
