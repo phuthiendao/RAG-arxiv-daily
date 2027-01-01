@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,6 +11,23 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code | Note |
 |:---------|:-----------------------|:---------|:------|:------|:------|
+|**2026-12-31**|**RAGossip: Inferring Document Membership in RAG through Target Fact Recovery**|Zixuan Zhang et.al.|[2612.50902](http://arxiv.org/abs/2612.50902)|null|-|
+|**2026-12-31**|**Private Vector Search for Cloud-Native Databases**|Rahul Rampure et.al.|[2612.50804](http://arxiv.org/abs/2612.50804)|null|-|
+|**2026-12-31**|**Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes**|Pedram Fard et.al.|[2612.50801](http://arxiv.org/abs/2612.50801)|null|-|
+|**2026-12-31**|**GRADE: Relevance-Aligned Grassmannian Subspace Compression for Dense Retrieval**|Jing Miao et.al.|[2612.50340](http://arxiv.org/abs/2612.50340)|null|-|
+|**2026-12-31**|**When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory**|Beichen Huang et.al.|[2612.50226](http://arxiv.org/abs/2612.50226)|**[link](https://github.com/Beichen-Hg/TCAL)**|-|
+|**2026-12-31**|**Bool-SPLADE: Expanding the Logical Expressivity of Learned Sparse Retrieval**|Hua Chen et.al.|[2612.50164](http://arxiv.org/abs/2612.50164)|null|-|
+|**2026-12-31**|**Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation**|Chengliang Liu et.al.|[2612.50090](http://arxiv.org/abs/2612.50090)|null|-|
+|**2026-12-31**|**Routing by Block Summaries Can Miss High-Scoring Keys in Compressed Sparse Attention**|Jin Kang et.al.|[2612.50036](http://arxiv.org/abs/2612.50036)|null|-|
+|**2026-12-31**|**RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning**|Dayi Song et.al.|[2612.49873](http://arxiv.org/abs/2612.49873)|null|ICLR 2027|
+|**2026-12-31**|**Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization**|Hao Yang et.al.|[2612.49805](http://arxiv.org/abs/2612.49805)|null|-|
+|**2026-12-31**|**Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects**|Yusuke Ohta et.al.|[2612.49600](http://arxiv.org/abs/2612.49600)|null|-|
+|**2026-12-30**|**GainRank: Marginal-Gain Reranking for Deep-Research Agents**|Haodong Chen et.al.|[2612.49492](http://arxiv.org/abs/2612.49492)|null|-|
+|**2026-12-30**|**An Empirical Study of Hybrid Retrieval Gains under Conformal Filtering**|Muhammad Aimal Rehman Chi-Kuang Yeh et.al.|[2612.49484](http://arxiv.org/abs/2612.49484)|null|-|
+|**2026-12-30**|**AI Agents for Chemical Process Safety: Incident and Enforcement Analysis**|Yichen Wang et.al.|[2612.49463](http://arxiv.org/abs/2612.49463)|null|-|
+|**2026-12-30**|**TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings**|Muhammad Mohsin Khadim et.al.|[2612.49230](http://arxiv.org/abs/2612.49230)|null|-|
+|**2026-12-30**|**Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks**|Jhojan Asdrubal Orozco Mompotes et.al.|[2612.49141](http://arxiv.org/abs/2612.49141)|null|-|
+|**2026-12-30**|**Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections**|Yong Zhang et.al.|[2612.48986](http://arxiv.org/abs/2612.48986)|null|-|
 |**2026-12-30**|**Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations**|Tz-Huan Hsu et.al.|[2612.48794](http://arxiv.org/abs/2612.48794)|null|-|
 |**2026-12-30**|**Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory**|Konstantinos Sarantinos et.al.|[2612.48768](http://arxiv.org/abs/2612.48768)|null|-|
 |**2026-12-30**|**Two Failure Modes, Two Judges: Breaking the Plausibility Catch-22 in Context-Aware Decoding**|Shengxi Zhang et.al.|[2612.48742](http://arxiv.org/abs/2612.48742)|null|-|
@@ -842,6 +859,36 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code | Note |
 |:---------|:-----------------------|:---------|:------|:------|:------|
+|**2026-12-31**|**Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents**|Gaole He et.al.|[2612.50913](http://arxiv.org/abs/2612.50913)|**[link](https://github.com/RichardHGL/Forescape_CHI2027)**|-|
+|**2026-12-31**|**To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents**|Qiang Ma et.al.|[2612.50894](http://arxiv.org/abs/2612.50894)|null|-|
+|**2026-12-31**|**FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation**|Loris Bergeron et.al.|[2612.50755](http://arxiv.org/abs/2612.50755)|null|-|
+|**2026-12-31**|**Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks**|Satanu Ghosh et.al.|[2612.50677](http://arxiv.org/abs/2612.50677)|null|-|
+|**2026-12-31**|**FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?**|Yiru Dong et.al.|[2612.50532](http://arxiv.org/abs/2612.50532)|null|-|
+|**2026-12-31**|**What Aggregate Accuracy Hides in Multimodal Agent Memory**|Congwen Liang et.al.|[2612.50504](http://arxiv.org/abs/2612.50504)|null|-|
+|**2026-12-31**|**The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery**|Alfonso Amayuelas et.al.|[2612.50434](http://arxiv.org/abs/2612.50434)|null|ICLR 2027|
+|**2026-12-31**|**Arena-OM: Agent Harness for Ontology Matching Evaluation**|Zhangcheng Qiang et.al.|[2612.50420](http://arxiv.org/abs/2612.50420)|null|-|
+|**2026-12-31**|**ClawDojo: Safe, Programmable Defense Testing for Personal Agents**|Reshabh K Sharma et.al.|[2612.50412](http://arxiv.org/abs/2612.50412)|null|-|
+|**2026-12-31**|**LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication**|Jonah McFadden et.al.|[2612.50345](http://arxiv.org/abs/2612.50345)|null|-|
+|**2026-12-31**|**Ontology World Models**|Jingyuan Wang et.al.|[2612.50332](http://arxiv.org/abs/2612.50332)|null|-|
+|**2026-12-31**|**Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots**|Yuzhe Gu et.al.|[2612.50307](http://arxiv.org/abs/2612.50307)|null|-|
+|**2026-12-31**|**AgentBridge: Efficient State Synchronization in Cloud-Edge Agent Systems**|Di Wu et.al.|[2612.50305](http://arxiv.org/abs/2612.50305)|null|-|
+|**2026-12-31**|**Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents**|Reshabh K Sharma et.al.|[2612.50281](http://arxiv.org/abs/2612.50281)|null|-|
+|**2026-12-31**|**Safety $\times$ Security: AgentS$^2$ Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems**|Wenjie Xiao et.al.|[2612.50228](http://arxiv.org/abs/2612.50228)|null|-|
+|**2026-12-31**|**EvoCost: Cost-Effective Agents via Harness Self-Evolution**|Meihao Fan et.al.|[2612.50163](http://arxiv.org/abs/2612.50163)|null|-|
+|**2026-12-31**|**TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems**|Samed Saka et.al.|[2612.50113](http://arxiv.org/abs/2612.50113)|null|-|
+|**2026-12-31**|**FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery**|Yewei Zhou et.al.|[2612.50110](http://arxiv.org/abs/2612.50110)|null|-|
+|**2026-12-31**|**Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents**|Hang Yan et.al.|[2612.50070](http://arxiv.org/abs/2612.50070)|null|-|
+|**2026-12-31**|**ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce**|Jeremy Blackburn et.al.|[2612.50030](http://arxiv.org/abs/2612.50030)|null|-|
+|**2026-12-31**|**SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents**|Jinchen Guan et.al.|[2612.50002](http://arxiv.org/abs/2612.50002)|null|-|
+|**2026-12-31**|**Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents**|Sumer S. Vaid et.al.|[2612.49975](http://arxiv.org/abs/2612.49975)|null|-|
+|**2026-12-31**|**InterReason: Sharing and Shaping Situated Reasoning with AR Agents**|Chenfei Zhu et.al.|[2612.49956](http://arxiv.org/abs/2612.49956)|null|-|
+|**2026-12-31**|**FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control**|Yuanpan Zhu et.al.|[2612.49909](http://arxiv.org/abs/2612.49909)|null|-|
+|**2026-12-31**|**The First Tap Is Personal: Stage-Aware Personalization for Small Mobile GUI Agents**|Jiaxing Zhao et.al.|[2612.49894](http://arxiv.org/abs/2612.49894)|null|-|
+|**2026-12-31**|**SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness**|Sibo Yi et.al.|[2612.49854](http://arxiv.org/abs/2612.49854)|null|-|
+|**2026-12-31**|**Decision instability beyond retrieval metrics in consolidated agent memory**|Unmesa Ray et.al.|[2612.49782](http://arxiv.org/abs/2612.49782)|null|ICLR 2027|
+|**2026-12-31**|**Timetable: Serving LLM Agents with Efficiency Contexts**|Yi Chen et.al.|[2612.49771](http://arxiv.org/abs/2612.49771)|null|-|
+|**2026-12-31**|**RoGE: Benchmarking Robot Adaptation in a Changing World**|Xuanya Zhu et.al.|[2612.49708](http://arxiv.org/abs/2612.49708)|null|-|
+|**2026-12-31**|**SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials**|Wangqian Miao et.al.|[2612.49673](http://arxiv.org/abs/2612.49673)|null|-|
 |**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[2612.41450](http://arxiv.org/abs/2612.41450)|null|-|
 |**2026-12-24**|**Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure**|Guanlin Mo et.al.|[2612.41435](http://arxiv.org/abs/2612.41435)|null|-|
 |**2026-12-24**|**Finite Groups have no Nontrivial Periodic Automorphism Towers**|Hazel Mak et.al.|[2612.41408](http://arxiv.org/abs/2612.41408)|null|-|
